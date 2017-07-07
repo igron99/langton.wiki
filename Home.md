@@ -14,7 +14,7 @@ left right up down - move map
 
 ### Buttons
 
-![sceme](https://yadi.sk/i/6iT4FfDR3KrQKE)
+![sceme](https://2.downloader.disk.yandex.ru/disk/87806fa2994e7f3f5a51d48ec110e88be0f53360c83a3b33584e9eb7d62f2423/59602c76/PWKgGRWFvCUlAvNyxVOQ-A32BEZrk45oUKhrOqPz0urTZ2bHv7Mtykvwq8cVhxlx3Z2m_iKMRJwe84TQ_7w8Ew%3D%3D?uid=0&filename=sceme.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=49122&hid=322fd3a702a9706f7b8c515e89090510&media_type=image&tknv=v2&etag=8753d0720a3a65c849c2a2438d343658)
 
 ### Comments
 
