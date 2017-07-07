@@ -1,6 +1,6 @@
-### Welcome to the langton wiki!
+# Welcome to the langton wiki!
 
-# Hot keys
+### Hot keys
 
 "+" - do one step forward (stop if running INF)
 
