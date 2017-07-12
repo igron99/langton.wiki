@@ -30,5 +30,5 @@ X86: https://yadi.sk/d/R14JGNA63Kyoyy
 
 ### Comments
 
-Mesh working when current size of one cell is greater then 8 pixels.
+Mesh and Tiles working when current size of one cell is greater then 8 pixels.
 
