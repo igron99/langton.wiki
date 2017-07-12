@@ -22,6 +22,12 @@ You need QT5.9 or newer.
 There is no additional arguments in compiler.
 Also you can use QtCreator.
 
+### Current builds:
+
+X64: https://yadi.sk/d/QWVbfSxn3KrQZk
+
+X86: https://yadi.sk/d/R14JGNA63Kyoyy
+
 ### Comments
 
 Mesh working when current size of one cell is greater then 8 pixels.
