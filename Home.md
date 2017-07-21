@@ -12,6 +12,8 @@ CTRL + "-" - zooom out
 
 left right up down - move map
 
+Shift + start/stop button (or space) - go to 0.
+
 ### Buttons
 
 ![sceme](http://savepic.ru/14821377.png)
