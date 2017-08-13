@@ -26,9 +26,9 @@ Also you can use QtCreator.
 
 ### Current builds:
 
-X64: https://yadi.sk/d/QWVbfSxn3KrQZk
+X64: https://yadi.sk/d/mEz3YSMF3LxNJV
 
-X86: https://yadi.sk/d/R14JGNA63Kyoyy
+X86: https://yadi.sk/d/iqOUyHLL3LxNLW
 
 ### Comments
 
